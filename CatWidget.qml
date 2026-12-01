@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -233,7 +234,7 @@ PluginComponent {
                     Row {
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "speed"
                             size: Theme.iconSize
                             color: Theme.surfaceVariantText
